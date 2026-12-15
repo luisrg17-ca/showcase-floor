@@ -1,34 +1,34 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Showcase · Revisión de piso</title>
+<title>Showcase · Floor Audit</title>
 <link rel="stylesheet" href="./style.css"></head>
-<body><header>Showcase · Revisión de piso</header>
-<main><h1>Revisión de piso</h1>
-<label id="shelfLabel">Estante actual<input id="shelf" placeholder="Ej. A1" maxlength="40"></label>
-<nav aria-label="Secciones">
-<button data-view="review" aria-pressed="true">Revisar precios</button>
-<button data-view="labels" aria-pressed="false">Etiquetas pendientes</button>
-<button data-view="counts" aria-pressed="false">Conteo de piso</button>
+<body><header>Showcase · Floor Audit</header>
+<main><h1>Floor Audit</h1>
+<label id="shelfLabel">Current shelf<input id="shelf" placeholder="e.g. A1" maxlength="40"></label>
+<nav aria-label="Sections">
+<button data-view="review" aria-pressed="true">Price Check</button>
+<button data-view="labels" aria-pressed="false">Pending Labels</button>
+<button data-view="counts" aria-pressed="false">Floor Count</button>
 </nav>
 <p id="notice" class="status" role="status"></p>
 <section id="review">
 <form id="lookup" class="controls">
-<label>Buscar por<select id="mode"><option value="sku">SKU exacto</option><option value="name">Nombre o palabra clave</option></select></label>
-<label>Producto<input id="query" required maxlength="100" placeholder="Ej. 43200" autocomplete="off"></label>
-<button class="primary">Buscar en Showcase</button>
+<label>Search by<select id="mode"><option value="sku">Exact SKU</option><option value="name">Name or keyword</option></select></label>
+<label>Product<input id="query" required maxlength="100" placeholder="e.g. 43200" autocomplete="off"></label>
+<button class="primary">Search Showcase</button>
 </form>
 <p id="catalogDate" class="muted"></p><div id="results"></div>
 </section>
 <section id="labels" hidden>
-<h2>Etiquetas pendientes</h2>
-<div class="row screen-only"><button id="exportLabels">Descargar CSV</button><button id="print">Imprimir lista</button></div>
+<h2>Pending Labels</h2>
+<div class="row screen-only"><button id="exportLabels">Download CSV</button><button id="print">Print list</button></div>
 <div id="labelList" class="card"></div>
 </section>
 <section id="counts" hidden>
-<h2>Conteo de piso</h2>
-<p class="muted">El total por SKU suma las piezas de todos los estantes registrados.</p>
-<div class="row screen-only"><button id="exportCounts">Descargar CSV</button></div>
+<h2>Floor Count</h2>
+<p class="muted">The floor total for each SKU includes units from all recorded shelves.</p>
+<div class="row screen-only"><button id="exportCounts">Download CSV</button></div>
 <div id="countList" class="card"></div>
 </section>
 </main>
