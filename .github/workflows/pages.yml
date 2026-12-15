@@ -32,7 +32,7 @@ jobs:
       - run: |
           node update-catalog.mjs
           mkdir public
-          cp index.html style.css script.js catalog.json showcase-logo.webp public/
+          cp index.html style.css script.js catalog.json SHOWCASE_logo.svg public/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: public
