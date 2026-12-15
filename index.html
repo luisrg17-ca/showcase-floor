@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Showcase · Revisión de piso</title>
+<link rel="stylesheet" href="./style.css"></head>
+<body><header>Showcase · Revisión de piso</header>
+<main><h1>Revisión de piso</h1>
+<label id="shelfLabel">Estante actual<input id="shelf" placeholder="Ej. A1" maxlength="40"></label>
+<nav aria-label="Secciones">
+<button data-view="review" aria-pressed="true">Revisar precios</button>
+<button data-view="labels" aria-pressed="false">Etiquetas pendientes</button>
+<button data-view="counts" aria-pressed="false">Conteo de piso</button>
+</nav>
+<p id="notice" class="status" role="status"></p>
+<section id="review">
+<form id="lookup" class="controls">
+<label>Buscar por<select id="mode"><option value="sku">SKU exacto</option><option value="name">Nombre o palabra clave</option></select></label>
+<label>Producto<input id="query" required maxlength="100" placeholder="Ej. 43200" autocomplete="off"></label>
+<button class="primary">Buscar en Showcase</button>
+</form>
+<p id="catalogDate" class="muted"></p><div id="results"></div>
+</section>
+<section id="labels" hidden>
+<h2>Etiquetas pendientes</h2>
+<div class="row screen-only"><button id="exportLabels">Descargar CSV</button><button id="print">Imprimir lista</button></div>
+<div id="labelList" class="card"></div>
+</section>
+<section id="counts" hidden>
+<h2>Conteo de piso</h2>
+<p class="muted">El total por SKU suma las piezas de todos los estantes registrados.</p>
+<div class="row screen-only"><button id="exportCounts">Descargar CSV</button></div>
+<div id="countList" class="card"></div>
+</section>
+</main>
+<script src="./script.js"></script>
+</body></html>
